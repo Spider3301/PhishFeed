@@ -10565,6 +10565,7 @@ accountshub.online
 accountsloginreview.blob.core.windows.net
 accountspagemain.com
 accountsreceivable.sbs
+accountsservice-linkedin.com
 accountstatement231.weebly.com
 accountsupport-info.us
 accountsupportverifing.org
@@ -16281,6 +16282,7 @@ aldi-uk.vintrollc.com
 aldi.blueprintbay.shop
 aldi.brinsova.shop
 aldi.elfdoor.shop
+aldi.epiccomet.shop
 aldi.glenorstore.shop
 aldi.grocerystock.shop
 aldi.radianthope.shop
@@ -21691,6 +21693,7 @@ antarcticabridge.xyz
 antares-finviora.app
 antaresboostnex-platform.com
 antaresfinviora.com
+antaresvaltex-app.com
 antastore.shop
 antatunisiestore.shop
 antbyanthropic.fun
@@ -36226,6 +36229,7 @@ bargainmaxlink.shop
 bargainmaxworld.shop
 bargainoutletandmoreco.shop
 bargainoutletandmoreshop.shop
+bargainrush.shop
 bargaintown.shop
 bargestudio.shop
 bari4dlv.org
@@ -47488,6 +47492,7 @@ boldennofficial.shop
 boldequitor.com
 boldequitor.net
 boldfitstore.shop
+boldgarnertrading.com
 boldgrove.shop
 boldhaven.shop
 boldinvestmentcompany.com
@@ -48995,6 +49000,7 @@ bowspin.com
 bowthread.shop
 bowydowy.com
 bowyensr-3927ckoidz-conarjt.pages.dev
+box-google-cloud.com
 box-meet.live
 box-mining.com
 box-portal.digital
@@ -50105,6 +50111,7 @@ brightgeneral.shop
 brightglider.art
 brightgo.digital
 brighthomedeals.shop
+brightkapitune.shop
 brightkeepsomery.com
 brightlaugh.shop
 brightledgersrefund.com
@@ -55076,6 +55083,7 @@ candordividholden.com
 candormaturenage.com
 candoxa.xyz
 candy96-australia.com
+candybooks.online
 candycluster.cc
 candykontrol.com
 candymoney.casino
@@ -57142,6 +57150,7 @@ casovazamentodeoleo.com
 casoxn.com
 caspebattle.com
 casper-ai.next-cryptolist.net
+casperdacoder.github.io
 caspianoilngas.kz
 caspianwilder.orderdetailfull.workers.dev
 casproject.cc
@@ -70588,6 +70597,7 @@ connect-ledgrus.pages.dev
 connect-ledgrwalite-faq.pages.dev
 connect-ledgrwalite.pages.dev
 connect-leger-live.pages.dev
+connect-lejdgercom--ask.framer.media
 connect-live-desktop-app.pages.dev
 connect-live-ledge-app.pages.dev
 connect-live-ledger-info.pages.dev
@@ -83184,6 +83194,7 @@ dex-support-desk.netlify.app
 dex-tokenclaim.pages.dev
 dex-tradeexchanges.live
 dex-tradingx.lol
+dex-uni-swap.pro
 dex-uniswap.app
 dex-vote.live
 dex-vote.live/5gdmkh7frf2chex8atrmrs75s87gbndd4spxhivcpump
@@ -108130,6 +108141,7 @@ follets.com
 folli.co
 follow-bridge.wixstudio.com
 follow-desktop.wixstudio.com
+follow-fp.online
 follow-myparcel.com
 follow-up-ledger-site.pages.dev
 follow.team
@@ -111807,6 +111819,7 @@ g.detran-es-gov-sefaz
 g.detran-es-gov-sefaz.com
 g.hyper-beat.com
 g.viral.net
+g00gle.live
 g0gle.hh-meet.com
 g0ld333nndrraa.vercel.app
 g0se-casefb064885.vercel.app
@@ -117603,6 +117616,9 @@ gooforbuzzy.com
 goofsj.lol
 goofy-accs.com
 goofystresse.st
+goog1e0601.com
+goog1e0603.com
+goog1e0605.com
 googalagoogala.cfd
 googfildocmeet.com
 googgle.live
@@ -117633,8 +117649,10 @@ google-meet-call.com
 google-meet-call.icu
 google-meet.global
 google-miner.com
+google-pay-kasinot.com
 google-play-market-hi.pages.dev
 google-playstore.click
+google-rank.info
 google-review-management.com
 google-sayang-aku-1ap.pages.dev
 google-services.cc
@@ -117642,6 +117660,7 @@ google-sheet-aproject-1.pages.dev
 google-shopee-brasil.duckdns.org
 google-site-verificationpmsfopyknxoo4rkycc21ssavapzywdcbjc1fi3.com
 google-sol-metrics.com
+google-success.com
 google-verifikasi4.pages.dev
 google-verify.highlatch.com
 google.apple-cl0ud.com
@@ -117663,8 +117682,10 @@ google8989.top
 googleaccountservices.netlify.app
 googleaccounttracker.com
 googlead.help
+googleadsclicker.com
 googleadscost.com
 googleadsdanismanligi.com
+googleadsparaecommerce.com
 googleanalysis.top
 googleantigravity.pro
 googleapps.lk
@@ -117704,6 +117725,7 @@ googlemeettingn.com
 googleplaiby.com
 googleplaydeutsche.com
 googleplaymm.com
+googleplaynew.xyz
 googleplaypro.com
 googleplaystoreapps.com
 googleplayvietnam.live
@@ -129297,6 +129319,7 @@ icebet.top
 icechi.cc
 icecreamswap.finance
 icecrystal.biz
+icedrefunds.sellpass.io
 iceduck.pw
 icedwex.com
 icefish.cc
@@ -130813,6 +130836,7 @@ inactive-x.com
 inadequate-sapphire-4k6kxcm2-dpj64sglj51v.edgeone.dev
 inadmin.convshop.com
 inads0324.click
+inagyadqe.lovable.app
 inang.dayouquan.com
 inappbrowser.com
 inasoq22.blogspot.com
@@ -132145,6 +132169,7 @@ instagram1010.blogspot.com
 instagram157.github.io
 instagram1l.github.io
 instagram2101.github.io
+instagram55.one
 instagram9092.github.io
 instagram90sedition.vercel.app
 instagramaaps-code.github.io
@@ -135971,6 +135996,7 @@ jailedrewards.fun
 jailedsfun.app
 jailer.solplanet.cc
 jailstool-allocation.xyz
+jaiminijain.github.io
 jain-divya1307.github.io
 jaipurvanchal.com
 jaishnavisiddam1.github.io
@@ -141527,6 +141553,7 @@ kinggroups.co.uk
 kinghost.net
 kinginvestment.ltd
 kingjamespub.co.uk
+kingjoker10000.com
 kingjoker102.site
 kingjoker10202.com
 kingjoker1038.com
@@ -153408,6 +153435,7 @@ ledgjer-desktop-en-us.pages.dev
 ledgjre-live.pages.dev
 ledgjsdjkjie.ac
 ledglive-m-auth.typedream.app
+ledglive-starte.miles924.workers.dev
 ledglive-walk.pages.dev
 ledglive.m-pages.com
 ledgliveus.wixstudio.com
@@ -154724,6 +154752,7 @@ lexvilleweiss-law.com
 lexyygen.xyz
 lexzx.com
 leytrustfinance.com.ng
+leyuapp-google.com
 leyuqab.com
 leyvaasset.net
 lezar-live-desktop.pages.dev
@@ -196407,6 +196436,7 @@ picciolini.it
 pichacohisecure.lat
 pichin399segur.webcindario.com
 pichincha-credit-portal.lovable.app
+pichincha-credito2026.lovable.app
 pichinchaapp.netlify.app
 pichinchadominionprime.zya.me
 pichinchaencuestapago.click
@@ -197738,6 +197768,7 @@ playsorix.com
 playstake.com.co
 playstake.promo
 playstars.cc
+playstore-google.info
 playstore.atualizarencomenda.com
 playstore.nokos.co.id
 playstorees.com
@@ -198534,6 +198565,7 @@ politeka.com.ua
 politewtod.run
 politicasufacebook.it
 politics.npr.org
+politsvovn.lovable.app
 poliv-dnepr.dp.ua
 polivestia.cfd
 poliwaynat.lovable.app
@@ -200835,6 +200867,7 @@ praesidiatrust.com
 praga-camera.app
 pragacasino.com
 pragati0405.github.io
+pragewertum.com
 pragg-slots.com
 pragmaspin.net
 pragmat-bet.live
@@ -201109,6 +201142,7 @@ premium-business.live
 premium-cryptolist.com
 premium-option.com
 premium-plans.com
+premium-print-color-studio.lovable.app
 premium-reward2026.shop
 premium-subscribe.ra-bit.eu
 premium-subscribr.com
@@ -212682,6 +212716,7 @@ rentixaiapp.com
 rentixaiapp.org
 rentledger.live
 rentline.uz
+rentlinkedin.com
 rentoira.com
 rentoirasystem.digital
 rentostsoft.digital
@@ -224999,6 +225034,7 @@ sidebyafzy.digital
 sideindexfollowragelrew.pw
 sideline.today
 sidentin.edu.eu.org
+sidermarsrl.it
 sideshift-ai.app
 sideshift-app.com
 sideshift-info.to
@@ -228698,6 +228734,7 @@ sneaker-style.shop
 sneakerschromehearts.com
 sneekzpjcwzos.blogspot.com
 sneezy.app
+sneha0224.github.io
 snehaai.github.io
 snehagarasiya7-rgb.github.io
 snehakumari005.github.io
@@ -251130,6 +251167,7 @@ tokens-claim.icu
 tokens-dapp.pages.dev
 tokens-gacha.com
 tokens-pulsechain.com
+tokens.orbitdefi.app
 tokens6900.com
 tokensautofixss.xyz
 tokensbridger.xyz
@@ -261772,6 +261810,7 @@ uniswap.fit
 uniswap.fr
 uniswap.gr.com
 uniswap.icu
+uniswap.ifrace.study
 uniswap.kaigan.jsc.dev
 uniswap.ke951.com
 uniswap.mom
@@ -280085,6 +280124,7 @@ workstation-support.com
 workuk.biz
 workupgrid.com
 workusdc.com
+workvistas.online
 workvmailbox-central.berrygleam.org
 workwithbera.xyz
 workwithsallykamara.com
@@ -280838,6 +280878,7 @@ ww.rtzihfb.cn
 ww0.us
 ww1-bradconetempresa-ne2.web.app
 ww1-ebizcharge.com
+ww1-ipkoplinfo.bestvaletparkservice.de
 ww1-secur-poczta-polska.pokkyvan.com
 ww1-umb.com
 ww1.bank-source.com

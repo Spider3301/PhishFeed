@@ -82469,6 +82469,7 @@ desktop.addicted-fun.pro
 desktop.atomicappwallet.xyz
 desktop.dir-whatapp.hl.cn
 desktop.framer.media
+desktop.ledger-app-application.io
 desktop.trust.gr.com
 desktopap-live.wixstudio.com
 desktopapp-installer.capital
@@ -111805,6 +111806,7 @@ g-gamb.cc
 g-host.live
 g-i-m-p.org
 g-i-trustcapital--com--auth.webflow.io
+g-ledger.at
 g-light.com
 g-mail.digital
 g-mont.sk
